@@ -1,5 +1,9 @@
 # Turnip for Garnet (Windows ARM64)
 
+[GarnetWoA](https://github.com/GarnetWoA/GarnetWoA) · [Installation guide](https://github.com/GarnetWoA/GarnetWoA/blob/main/docs/INSTALL.md)
+
+Development source for the [Adreno 710 graphics stack](https://github.com/GarnetWoA/GarnetWoA#graphics). A standalone checkout lacks some required build inputs.
+
 Use a private working copy and the sibling GarnetKit SDK. Keep one build
 at a time per Mesa tree. Under the ignored `.deps/`, link:
 
@@ -28,3 +32,9 @@ compiler version and Mesa sources. Recipe edits invalidate old shaders.
 
 The PC checks ARM64 and the Vulkan entry point. Before deployment, run the
 targeted Vulkan CTS list on the device and compare with known failures.
+
+## License
+
+Original project code and documentation are available under the [MIT license](LICENSE).
+Keep the copyright and permission notices when redistributing copies or substantial portions.
+Mesa and DirectX-Headers retain their upstream terms. Check the original file headers and [Mesa licensing guidance](https://docs.mesa3d.org/license.html) for the code touched by the patch.
